@@ -5,9 +5,9 @@
     <description>Allows XMPP entities to discover services external to the XMPP network, such as STUN and TURN servers.</description>
     <author>Guus der Kinderen</author>
     <version>${project.version}</version>
-    <date>2025-06-12</date>
-    <minServerVersion>4.2.0</minServerVersion>
-    <minJavaVersion>1.8</minJavaVersion>
+    <date>2026-12-28</date>
+    <minServerVersion>5.1.0</minServerVersion>
+    <minJavaVersion>17</minJavaVersion>
 
     <databaseKey>externalservicediscovery</databaseKey>
     <databaseVersion>1</databaseVersion>

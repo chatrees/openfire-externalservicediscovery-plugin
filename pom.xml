@@ -5,13 +5,13 @@
     <parent>
         <artifactId>plugins</artifactId>
         <groupId>org.igniterealtime.openfire</groupId>
-        <version>4.3.0</version>
+        <version>5.1.2-jakarta-09122026</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.igniterealtime.openfire.plugins</groupId>
     <artifactId>externalservicediscovery</artifactId>
-    <version>1.0.5-SNAPSHOT</version>
+    <version>1.0.5-jakarta-28122026</version>
 
     <name>External Service Discovery Plugin</name>
     <description>Openfire plugin that implements XEP-0215: External Service Discovery, allowing XMPP entities to discover services external to the XMPP network.</description>
@@ -32,17 +32,16 @@
             <plugin>
                 <artifactId>maven-assembly-plugin</artifactId>
             </plugin>
-            <!-- Compiles the Openfire Admin Console JSP pages. -->
+            <!-- Compiles the Openfire Admin Console JSP pages. Its settings are in the parent. -->
             <plugin>
-                <groupId>org.eclipse.jetty</groupId>
-                <artifactId>jetty-jspc-maven-plugin</artifactId>
-                <!-- Force the Openfire 4.2.x compatible version of JSP -->
-                <version>9.2.14.v20151106</version>
+                <groupId>org.eclipse.jetty.ee9</groupId>
+                <artifactId>jetty-ee9-jspc-maven-plugin</artifactId>
+                <version>${jetty.version}</version>
                 <dependencies>
                     <dependency>
-                        <groupId>org.igniterealtime.openfire</groupId>
-                        <artifactId>xmppserver</artifactId>
-                        <version>${openfire.version}</version>
+                        <groupId>org.eclipse.jdt</groupId>
+                        <artifactId>ecj</artifactId>
+                        <version>3.36.0</version>
                     </dependency>
                 </dependencies>
             </plugin>
